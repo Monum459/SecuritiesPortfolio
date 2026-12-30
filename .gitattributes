@@ -1,0 +1,23 @@
+# Автоопределение текстовых файлов и нормализация окончаний строк
+* text=auto
+
+# Улучшенный diff для исходного кода .NET
+*.cs text diff=csharp
+*.csx text diff=csharp
+*.cshtml text diff=html
+*.razor text diff=html
+
+# Файлы решений и проектов Visual Studio
+*.sln text eol=crlf
+*.csproj text eol=crlf
+
+# Скрипты для Linux/macOS всегда с LF
+*.sh text eol=lf
+
+# Бинарные файлы (не пытаться сливать и менять переносы строк)
+*.dll binary
+*.exe binary
+*.pdb binary
+*.png binary
+*.jpg binary
+*.ico binary

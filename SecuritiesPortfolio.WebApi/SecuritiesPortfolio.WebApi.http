@@ -1,0 +1,6 @@
+@SecuritiesPortfolio.WebApi_HostAddress = http://localhost:5293
+
+GET {{SecuritiesPortfolio.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
